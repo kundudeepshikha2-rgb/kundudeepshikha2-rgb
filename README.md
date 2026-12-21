@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Deepshikha Kundu
 
-<!--
-**kundudeepshikha2-rgb/kundudeepshikha2-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- IT Engineering Student
+- Currently in my 3rd Semester
+- Interested in Web Development and AI
+- Based in Kolkata, India
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- C Programming
+- Data Structures and Algorithms
+- Git and GitHub
+- HTML and CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 My Goals
+- Build real-world projects
+- Improve my problem-solving skills
+- Explore new technologies
+- Prepare for internships
+
+## 💻 My Projects
+Coming soon! 🚀
+
+## 📫 Connect With Me
+- LinkedIn: Coming soon
+
+
+
+
